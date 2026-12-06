@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: "Avenir Next", "Segoe UI", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Iowan Old Style", Palatino, Georgia, ui-serif, serif;
+  --color-paper: #f3efe6;
+  --color-ink: #1c1916;
+  --color-muted: #6d645b;
+  --color-line: #e3d9cc;
+  --color-card: #fffdf8;
+  --color-teal: #0f3f3a;
+  --color-teal-deep: #0a2c29;
+  --color-clay: #9a3412;
+  --color-clay-soft: #f6e4d8;
+}
+
+body {
+  background:
+    radial-gradient(circle at top left, rgb(15 63 58 / 8%), transparent 28rem),
+    var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
+
+.font-serif {
+  font-family: var(--font-serif);
+}
